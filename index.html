@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohamed Salah - Cybersecurity & DevOps Portfolio</title>
+    <title>Mohamed Fayad - DevOps Engineer Portfolio</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
         * {
@@ -99,6 +99,7 @@
             font-size: 4rem;
             margin-bottom: 1rem;
             background: linear-gradient(45deg, #00ff88, #00d4ff);
+            background-clip: text;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             animation: glow 2s ease-in-out infinite alternate;
@@ -350,14 +351,28 @@
             color: #00ff88;
         }
 
-        /* Education & Certifications */
-        .education-card, .cert-card {
+        /* Education, Experience & Certifications */
+        .education-card, .experience-card, .cert-card {
             background: rgba(0, 0, 0, 0.3);
             padding: 1.5rem;
             border-radius: 10px;
             margin-bottom: 1rem;
             color: white;
             border-left: 4px solid #00ff88;
+        }
+
+        .job-meta {
+            color: #b8ffd8;
+            margin-bottom: 0.8rem;
+            font-size: 0.95rem;
+        }
+
+        .experience-card ul {
+            padding-left: 1.2rem;
+        }
+
+        .experience-card li {
+            margin-bottom: 0.5rem;
         }
 
         .cert-grid {
@@ -431,11 +446,12 @@
     <!-- Header -->
     <header>
         <nav>
-            <a href="#home" class="logo">MS</a>
+            <a href="#home" class="logo">MF</a>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -450,9 +466,9 @@
             <div class="floating-element" style="bottom: 30%; left: 20%; width: 40px; height: 40px; animation-delay: 4s;"></div>
         </div>
         <div class="hero-content">
-            <h1>Mohamed Salah</h1>
-            <p>Faculty of Computing & Data Science Student | Aspiring DevOps Engineer</p>
-            <p>Passionate about DevOps, and Backend Development</p>
+            <h1>Mohamed Fayad</h1>
+            <p>DevOps Engineer</p>
+            <p>Passionate about automation, scalability, and reliable software delivery</p>
             <a href="#about" class="cta-button">Explore My Journey</a>
         </div>
     </section>
@@ -467,29 +483,20 @@
                         <div class="profile-placeholder">
                             <i class="fas fa-user"></i>
                         </div>
-                        <h3 style="color: #00ff88; margin-top: 1rem;">Mohamed Salah</h3>
-                        <p style="color: white;">Alexandria, Egypt 🇪🇬</p>
+                        <h3 style="color: #00ff88; margin-top: 1rem;">Mohamed Fayad</h3>
+                        <p style="color: white;">Cairo, Egypt 🇪🇬</p>
                     </div>
                     <div class="about-text">
-                        <h3 style="color: #00ff88; margin-bottom: 1rem;">🎓 Current Education</h3>
+                        <h3 style="color: #00ff88; margin-bottom: 1rem;">📝 Professional Summary</h3>
                         <div class="education-card">
-                            <h4>BSc in Cybersecurity & Data Science</h4>
-                            <p><i class="fas fa-university"></i> Faculty of Computing and Data Science</p>
-                            <p><i class="fas fa-calendar"></i> Expected Graduation: July 2026</p>
-                            <p><strong>Relevant Courses:</strong> Networking, Operating Systems, Databases, Programming (Java, Python, C), Web Development, Cybersecurity Fundamentals</p>
+                            <p>Enthusiastic DevOps Engineer passionate about automation, scalability, and reliable software delivery. Experienced in applying DevOps practices to streamline workflows, improve collaboration, and bridge the gap between development and operations.</p>
                         </div>
-                        
-                        <h3 style="color: #00ff88; margin: 2rem 0 1rem;">🎯 Career Goals</h3>
-                        <div class="goals-grid">
-                            <div class="goal-card">
-                                <h4><i class="fas fa-hourglass-start"></i> Short Term</h4>
-                                <p>Land a DevOps job 2026</p>
-                            </div>
-                            <div class="goal-card">
-                                <h4><i class="fas fa-certificate"></i> Long Term</h4>
-                                <p>Become Certified Kubernetes Administrator </p>
-                            </div>
-                            
+
+                        <h3 style="color: #00ff88; margin: 2rem 0 1rem;">🎓 Education</h3>
+                        <div class="education-card">
+                            <h4>Alexandria University</h4>
+                            <p><i class="fas fa-university"></i> Faculty of Computing and Data Science</p>
+                            <p><i class="fas fa-calendar"></i> Sep 2022 – Expected Jun 2026</p>
                         </div>
                     </div>
                 </div>
@@ -500,72 +507,79 @@
     <!-- Skills Section -->
     <section id="skills">
         <div class="container">
-            <h2 class="section-title">Technical Arsenal</h2>
+            <h2 class="section-title">Technical Skills</h2>
             <div class="skills-grid">
                 <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">C</span>
-                        <span class="skill-tag">PHP</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">SQL</span>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-globe"></i> Web & Frameworks</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">React</span>
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">Spring Boot</span>
-                        <span class="skill-tag">Django</span>
-                        <span class="skill-tag">HTML/CSS</span>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> Databases</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">MongoDB</span>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-cloud"></i> DevOps & Cloud</h3>
+                    <h3><i class="fas fa-box"></i> Containers & Orchestration</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">Git/GitHub</span>
-                        <span class="skill-tag">Nginx</span>
-                        <span class="skill-tag">AWS EC2</span>
-                        <span class="skill-tag">AWS S3</span>
-                        <span class="skill-tag">Ansible</span>
-                        <span class="skill-tag">Jenkins</span>
-                        
+                        <span class="skill-tag">Kubernetes</span>
                     </div>
                 </div>
                 
                 <div class="skill-category">
-                    <h3><i class="fas fa-shield-alt"></i> Cybersecurity</h3>
+                    <h3><i class="fas fa-code-branch"></i> CI/CD</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Nmap</span>
-                        <span class="skill-tag">OpenVAS</span>
-                        <span class="skill-tag">Nikto</span>
-                        <span class="skill-tag">YARA</span>
-                        <span class="skill-tag">DVWA</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">GitHub Actions</span>
                     </div>
                 </div>
                 
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Infrastructure & IaC</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Ansible</span>
+                        <span class="skill-tag">Terraform</span>
+                        <span class="skill-tag">Helm</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-chart-line"></i> Monitoring & Observability</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Prometheus</span>
+                        <span class="skill-tag">Grafana</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-network-wired"></i> Web & Load Balancing</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">NGINX</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AWS EC2</span>
+                        <span class="skill-tag">AWS EKS</span>
+                        <span class="skill-tag">AWS Auto Scaling</span>
+                        <span class="skill-tag">AWS IAM</span>
+                        <span class="skill-tag">AWS VPC</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+
                 <div class="skill-category">
                     <h3><i class="fas fa-users"></i> Soft Skills</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Teamwork</span>
                         <span class="skill-tag">Problem Solving</span>
-                        <span class="skill-tag">Fast Learner</span>
-                        <span class="skill-tag">Pressure Work</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Adaptability</span>
+                        <span class="skill-tag">Time Management</span>
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Teamwork</span>
                     </div>
                 </div>
             </div>
@@ -574,13 +588,49 @@
                 <h3 style="color: #00ff88; text-align: center; margin-bottom: 2rem;">🏆 Certifications</h3>
                 <div class="cert-grid">
                     <div class="cert-card">
-                        <h4><i class="fas fa-network-wired"></i> CCNA: Enterprise Networking, Security, and Automation</h4>
-                        <p>Cisco Certified Network Associate</p>
+                        <h4><i class="fas fa-certificate"></i> AWS Certified Cloud Practitioner</h4>
+                        <p>Issued Jul 2025 – Expires Jul 2028</p>
+                        <p>Credential ID: 27cc4c942eb74fd881d02661aa8c3c55</p>
                     </div>
-                    <div class="cert-card">
-                        <h4><i class="fas fa-desktop"></i> Operating Systems Basics</h4>
-                        <p>Cisco Networking Academy</p>
-                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="section-bg">
+                <div class="experience-card">
+                    <h4>DevOps Engineer Intern — Safe Me</h4>
+                    <p class="job-meta">Feb 2026 – Present</p>
+                    <ul>
+                        <li>Designed and implemented cloud-native infrastructure for AI-based applications using containerized microservices.</li>
+                        <li>Worked with Kubernetes for container orchestration and deployment automation.</li>
+                        <li>Implemented monitoring and logging using Prometheus and Grafana to ensure reliability and observability.</li>
+                        <li>Collaborated on scalable and secure on-premises AI infrastructure architecture.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h4>DevOps Engineer Intern — Digital Egypt Pioneers Initiative (DEPI)</h4>
+                    <p class="job-meta">Jun 2025 – Jan 2026</p>
+                    <ul>
+                        <li>Implemented DevOps practices including containerization, CI/CD pipelines, and infrastructure automation.</li>
+                        <li>Worked with AWS services to deploy and monitor scalable applications.</li>
+                        <li>Gained hands-on experience with Prometheus, Grafana, Terraform, and Ansible in real-world projects.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <h4>Software Engineer Intern — MAIM Digital Solutions</h4>
+                    <p class="job-meta">Jul 2025 – Sep 2025</p>
+                    <ul>
+                        <li>Developed and deployed full-stack applications using Node.js, React, and MongoDB.</li>
+                        <li>Built RESTful APIs and integrated frontend and backend components for scalable performance.</li>
+                        <li>Integrated authentication and database management features.</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -589,63 +639,41 @@
     <!-- Projects Section -->
     <section id="projects">
         <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
+            <h2 class="section-title">Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
-                    <h3 class="project-title"><i class="fas fa-ticket-alt"></i> TicketHub</h3>
-                    <p>Full-stack Event Management Platform with advanced booking system and QR code integration for seamless event management.</p>
+                    <h3 class="project-title"><i class="fas fa-cogs"></i> Spring PetClinic CI/CD Pipeline (2025)</h3>
+                    <p>Designed and implemented a complete CI/CD pipeline automating builds, deployments, and quality checks.</p>
                     <div class="tech-stack">
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Node.js</span>
-                        <span class="tech-tag">Express</span>
-                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Jenkins</span>
+                        <span class="tech-tag">GitHub Actions</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">SonarQube</span>
+                        <span class="tech-tag">Trivy</span>
+                        <span class="tech-tag">Prometheus</span>
+                        <span class="tech-tag">Grafana</span>
                     </div>
-                    <p><strong>Features:</strong> Event creation, ticket booking, QR code system</p>
+                    <p><strong>Highlights:</strong> Integrated quality/security scans, Slack notifications, and optional MySQL/PostgreSQL support.</p>
                     <p><i class="fab fa-github"></i> Available on GitHub</p>
                 </div>
                 
                 <div class="project-card">
-                    <h3 class="project-title"><i class="fas fa-search"></i> Vulnerability Scanning Project</h3>
-                    <p>Comprehensive network security assessment using professional penetration testing tools to identify and analyze vulnerabilities.</p>
+                    <h3 class="project-title"><i class="fas fa-cloud-upload-alt"></i> Cloud-Native Microservices on AWS EKS (2026)</h3>
+                    <p>Architected and deployed an 11-service microservices platform on Amazon EKS with auto-scaling and high availability.</p>
                     <div class="tech-stack">
-                        <span class="tech-tag">Nmap</span>
-                        <span class="tech-tag">OpenVAS</span>
-                        <span class="tech-tag">Nikto</span>
+                        <span class="tech-tag">AWS EKS</span>
+                        <span class="tech-tag">Kubernetes</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Terraform</span>
+                        <span class="tech-tag">ArgoCD</span>
+                        <span class="tech-tag">GitHub Actions</span>
+                        <span class="tech-tag">Kustomize</span>
+                        <span class="tech-tag">ECR</span>
+                        <span class="tech-tag">OpenTelemetry</span>
+                        <span class="tech-tag">NGINX Ingress</span>
                     </div>
-                    <p><strong>Scope:</strong> Local network scanning, router vulnerabilities, system hardening recommendations</p>
-                </div>
-                
-                <div class="project-card">
-                    <h3 class="project-title"><i class="fas fa-virus"></i> YARA Detection Rules</h3>
-                    <p>Automated malware detection system using custom YARA rules for identifying malicious files and patterns.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">YARA</span>
-                        <span class="tech-tag">yarGen</span>
-                        <span class="tech-tag">Python</span>
-                    </div>
-                    <p><strong>Achievement:</strong> Created automated rule generation and testing framework</p>
-                </div>
-                
-                <div class="project-card">
-                    <h3 class="project-title"><i class="fas fa-bug"></i> DVWA Exploits</h3>
-                    <p>Hands-on penetration testing practice covering various web application vulnerabilities and attack vectors.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">SQL Injection</span>
-                        <span class="tech-tag">XSS</span>
-                        <span class="tech-tag">CSRF</span>
-                    </div>
-                    <p><strong>Skills:</strong> Web application security, ethical hacking fundamentals</p>
-                </div>
-                
-                <div class="project-card">
-                    <h3 class="project-title"><i class="fas fa-terminal"></i> Buffer Overflow Demo</h3>
-                    <p>Educational cybersecurity demonstration showcasing buffer overflow exploitation techniques in a controlled Linux environment.</p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">C</span>
-                        <span class="tech-tag">GDB</span>
-                        <span class="tech-tag">Linux</span>
-                    </div>
-                    <p><strong>Result:</strong> Successfully demonstrated shell access through buffer overflow exploitation</p>
+                    <p><strong>Highlights:</strong> Provisioned AWS infra with Terraform, implemented GitOps via ArgoCD, and added OpenTelemetry observability.</p>
+                    <p><i class="fab fa-github"></i> Available on GitHub</p>
                 </div>
             </div>
         </div>
@@ -657,14 +685,19 @@
             <h2 class="section-title">Let's Connect</h2>
             <div class="section-bg">
                 <div style="text-align: center; margin-bottom: 2rem; color: white;">
-                    <h3>Ready to discuss opportunities in Cybersecurity and DevOps?</h3>
-                    <p>I'm actively seeking Summer 2025 internships and always open to networking with industry professionals.</p>
+                    <h3>Ready to discuss DevOps opportunities?</h3>
+                    <p>Open to internship and entry-level DevOps roles with a focus on cloud-native systems and automation.</p>
                 </div>
                 <div class="contact-grid">
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i>
                         <h4>Email</h4>
-                        <a href="mailto:mohamed.salah@example.com">mohamedfayaduwk@gmail.com</a>
+                        <a href="mailto:cds.mohamedsalah30408@alexu.edu.eg">cds.mohamedsalah30408@alexu.edu.eg</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone</h4>
+                        <a href="tel:+201060092939">+20 106 009 2939</a>
                     </div>
                     <div class="contact-item">
                         <i class="fab fa-github"></i>
@@ -674,18 +707,13 @@
                     <div class="contact-item">
                         <i class="fab fa-linkedin"></i>
                         <h4>LinkedIn</h4>
-                        <a href="https://linkedin.com/in/mohamed-fayad-5bb34b31b" target="_blank">LinkedIn Profile</a>
+                        <a href="https://linkedin.com/in/mohamed-fayad22" target="_blank">linkedin.com/in/mohamed-fayad22</a>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
                         <h4>Location</h4>
-                        <p>Alexandria, Egypt</p>
+                        <p>Cairo, Egypt</p>
                     </div>
-                </div>
-                
-                <div style="margin-top: 3rem; text-align: center; color: white;">
-                    <h4><i class="fas fa-language"></i> Languages</h4>
-                    <p><strong>Arabic:</strong> Native | <strong>English:</strong> Professional</p>
                 </div>
             </div>
         </div>
@@ -746,8 +774,8 @@
             });
         });
 
-        // Observe all project cards and skill categories
-        document.querySelectorAll('.project-card, .skill-category').forEach(el => {
+        // Observe project cards, skill categories, and experience cards
+        document.querySelectorAll('.project-card, .skill-category, .experience-card').forEach(el => {
             el.style.opacity = '0';
             el.style.transform = 'translateY(30px)';
             el.style.transition = 'all 0.6s ease';
